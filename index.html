@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17142f">
+  <meta name="description" content="Una sorpresa mágica de cumpleaños para Yeimi.">
+  <title>Una sorpresa mágica para Yeimi ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <span class="star s1">✦</span><span class="star s2">✧</span>
+    <span class="star s3">✦</span><span class="star s4">✧</span>
+    <span class="star s5">✦</span><span class="star s6">✧</span>
+    <span class="glow"></span>
+  </div>
+
+  <header class="topbar">
+    <span class="eyebrow">✦ UN MENSAJE DEL UNIVERSO ✦</span>
+    <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Activar melodía</span>
+    </button>
+  </header>
+
+  <main class="shell">
+    <div class="progress" aria-label="Progreso de la sorpresa">
+      <span id="progressFill"></span>
+    </div>
+
+    <section class="screen active" data-screen="0">
+      <div class="orb">✧</div>
+      <p class="kicker">ALGO BRILLA POR AQUÍ...</p>
+      <h1>¡Hola, <em>Yeimi</em>!</h1>
+      <p class="lead">Parece que ha llegado hasta ti una pequeña sorpresa mágica.</p>
+      <div class="gift" aria-hidden="true">
+        <span class="gift-spark spark-a">✦</span>
+        <span class="gift-spark spark-b">✧</span>
+        <div class="gift-box"><div class="lid"></div><div class="ribbon-v"></div><div class="ribbon-h"></div></div>
+      </div>
+      <button class="primary" data-next type="button">Descubrir mi sorpresa <span>✧</span></button>
+      <p class="tiny">Psst... activa la melodía si quieres acompañar la aventura ♡</p>
+    </section>
+
+    <section class="screen" data-screen="1">
+      <p class="kicker">MENSAJE URGENTE · NIVEL DE IMPORTANCIA: MÁXIMO</p>
+      <h2>¡Alto ahí, Yeimi! 🐾</h2>
+      <p class="lead">Tengo una misión importantísima y necesito toda tu atención.</p>
+      <div class="plush-frame">
+        <div class="photo-glow"></div>
+        <img src="assets/peluche-yeimi.webp" alt="Peluche mensajero con bufanda roja, verde y blanca">
+        <span class="photo-caption">Tu mensajero secreto</span>
+      </div>
+      <div class="speech">
+        <span class="speech-mark">“</span>
+        ¡Me contrataron para entregarte una felicitación! No me pagan, pero acepté porque soy un profesional... y porque me veo adorable. 😂
+      </div>
+      <button class="primary" data-next type="button">A ver, ¿qué tienes para mí? <span>→</span></button>
+    </section>
+
+    <section class="screen" data-screen="2">
+      <p class="kicker">REDOBLE DE TAMBORES MÁGICOS...</p>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <h2 class="birthday-title">¡Feliz cumpleaños,<br><em>Yeimi!</em></h2>
+      <p class="lead">Que este nuevo año de vida venga cargado de momentos bonitos, sueños que se cumplan, carcajadas inesperadas y muchas razones para sonreír.</p>
+      <div class="wish-card">
+        <span>✦</span>
+        <p>Que la magia te encuentre en los días sencillos y te acompañe en las aventuras grandes.</p>
+        <span>✦</span>
+      </div>
+      <button class="primary" data-next type="button">Tengo una última sorpresa <span>♡</span></button>
+    </section>
+
+    <section class="screen" data-screen="3">
+      <div class="final-stars">✧ ✦ ✧</div>
+      <h2>¡Misión cumplida!</h2>
+      <p class="lead">El mensajero ha entregado su encargo. Ahora solo falta una cosa: ¡que disfrutes muchísimo tu día!</p>
+      <div class="signature-card">
+        <span class="heart">♡</span>
+        <p>De alguien que quiso hacerte sonreír ❤️</p>
+      </div>
+      <div class="plush-mini">
+        <img src="assets/peluche-yeimi.webp" alt="El pequeño mensajero de Yeimi">
+      </div>
+      <button id="celebrate" class="primary" type="button">¡Celebrar! 🎉</button>
+      <button id="restart" class="text-button" type="button">Volver a vivir la sorpresa ↻</button>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño, un poquito de magia y muchas ganas de hacerte sonreír.</footer>
+  <div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
